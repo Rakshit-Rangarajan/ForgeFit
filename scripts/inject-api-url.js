@@ -24,7 +24,7 @@ if (!API_URL) {
 }
 
 const files = [
-  path.join(__dirname, '../frontend/public/app/index.html'),
+  path.join(__dirname, '../public/app/index.html'),
 ];
 
 let replaced = 0;

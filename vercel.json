@@ -2,18 +2,8 @@
   "version": 2,
   "name": "forgefit",
   "buildCommand": "node scripts/inject-api-url.js",
-  "outputDirectory": "frontend/public",
+  "outputDirectory": "public",
   "framework": null,
-  "routes": [
-    {
-      "src": "/app/(.*)",
-      "dest": "/app/$1"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -1,0 +1,23 @@
+:root { color-scheme: dark; font: 1rem/1.5 system-ui, sans-serif; background: #111217; color: #f6f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main { width: min(calc(100% - 2rem), 36rem); margin-inline: auto; }
+header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding-block: 1.1rem; border-bottom: 1px solid #393740; color: #c0bdc7; }
+header strong { font: 850 1.25rem/1 system-ui, sans-serif; letter-spacing: -.07em; color: white; }
+header strong span { color: #ff5274; }
+main { padding-block: 1.8rem 3rem; }
+h1, h2 { margin: 0; line-height: 1.1; font-weight: 780; letter-spacing: -.045em; }
+h1 { font-size: clamp(2.75rem, 10vw, 4.5rem); }
+h2 { font-size: 1.55rem; }
+p { margin: .65rem 0 1rem; color: #c9c5cf; }
+section { border: 1px solid #383741; background: #1a1b23; border-radius: 1rem; padding: 1.15rem; margin-bottom: .8rem; }
+.section-note { font-size: .9rem; }
+label { display: flex; gap: .65rem; align-items: center; min-height: 2.6rem; cursor: pointer; }
+input { width: 1.15rem; height: 1.15rem; accent-color: #ff6482; }
+#workout { color: #b5e2c1; margin-bottom: 0; }
+#water { font-size: 1.2rem; color: #a5d4ff; font-weight: 650; }
+.controls { display: flex; flex-wrap: wrap; gap: .6rem; }
+button { min-height: 2.75rem; padding: .6rem .85rem; font: 700 1rem system-ui, sans-serif; color: #200911; background: #ff6482; border: 1px solid #ff6482; border-radius: .6rem; cursor: pointer; }
+button.secondary { color: #e4dfe8; background: #23242b; border-color: #565363; }
+button:disabled { opacity: .55; cursor: default; }
+button:focus-visible, input:focus-visible { outline: 2px solid #f5e5fb; outline-offset: 3px; }

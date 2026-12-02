@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ForgeFit · Guest demo</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header><strong>FORGE<span>FIT</span></strong><span>Guest demo</span></header>
+  <main>
+    <h1>Log a session.</h1>
+    <p>Try the workout checklist and water log with fictional entries. Your changes stay in this browser.</p>
+    <section aria-labelledby="workout-title">
+      <h2 id="workout-title">Sample workout</h2>
+      <p class="section-note">Mark the example activities complete to see the session update.</p>
+      <label><input type="checkbox" data-exercise="squat"> Bodyweight squats</label>
+      <label><input type="checkbox" data-exercise="push-up"> Push-ups</label>
+      <label><input type="checkbox" data-exercise="plank"> Plank hold</label>
+      <p id="workout" role="status"></p>
+    </section>
+    <section aria-labelledby="hydration-title">
+      <h2 id="hydration-title">Water log</h2>
+      <p id="water" role="status"></p>
+      <div class="controls">
+        <button type="button" id="add">Log a glass</button>
+        <button type="button" id="undo" class="secondary">Undo glass</button>
+      </div>
+    </section>
+    <button id="reset" type="button" class="secondary">Reset demo</button>
+  </main>
+</body>
+</html>
